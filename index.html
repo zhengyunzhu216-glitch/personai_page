@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fff4f7">
+  <meta name="description" content="鄭云筑的個人介紹頁，分享興趣與專長。">
+  <title>鄭云筑｜我的小小個人頁</title>
+  <style>
+    :root {
+      --pink: #f5a9bd;
+      --pink-dark: #d96f91;
+      --cream: #fffaf5;
+      --ink: #55464c;
+      --muted: #88777e;
+      --card: #ffffff;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      color: var(--ink);
+      background:
+        radial-gradient(circle at 8% 12%, #ffe2eb 0 7rem, transparent 7.1rem),
+        radial-gradient(circle at 92% 88%, #fce9d8 0 8rem, transparent 8.1rem),
+        var(--cream);
+      font-family: "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+      line-height: 1.7;
+    }
+    .wrap { width: min(880px, calc(100% - 36px)); margin: 0 auto; padding: 34px 0 48px; }
+    header { text-align: center; padding: 38px 20px 30px; }
+    .eyebrow {
+      display: inline-block; padding: 5px 14px; border-radius: 99px;
+      color: var(--pink-dark); background: #ffe8ef; font-size: .88rem;
+      letter-spacing: .08em;
+    }
+    h1 { margin: 15px 0 5px; font-size: clamp(2.2rem, 7vw, 3.5rem); letter-spacing: .06em; }
+    .subtitle { margin: 0; color: var(--muted); }
+    .sparkle { color: var(--pink-dark); }
+    .intro {
+      max-width: 620px; margin: 12px auto 0; padding: 0 8px;
+      color: var(--muted);
+    }
+    .cards { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; margin-top: 18px; }
+    .card {
+      padding: 27px 25px; background: var(--card); border: 1px solid #f7e5e9;
+      border-radius: 24px; box-shadow: 0 10px 28px #b77b8b12;
+    }
+    .icon {
+      display: grid; place-items: center; width: 54px; height: 54px;
+      border-radius: 18px; background: #fff0f4; font-size: 1.7rem;
+    }
+    h2 { margin: 14px 0 12px; font-size: 1.35rem; }
+    ul { margin: 0; padding: 0; list-style: none; }
+    li { padding: 7px 0; color: var(--muted); }
+    li::before { content: "♡"; color: var(--pink-dark); margin-right: 9px; }
+    .note {
+      margin-top: 18px; padding: 23px; text-align: center; border-radius: 22px;
+      background: #fff0f4; color: #9b6576;
+    }
+    footer { margin-top: 28px; text-align: center; color: #a18e95; font-size: .88rem; }
+    @media (max-width: 600px) {
+      .wrap { width: min(100% - 26px, 500px); padding-top: 18px; }
+      header { padding: 30px 8px 22px; }
+      .cards { grid-template-columns: 1fr; }
+      .card { padding: 23px; }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .card { transition: transform .2s ease, box-shadow .2s ease; }
+      .card:hover { transform: translateY(-4px); box-shadow: 0 14px 30px #b77b8b20; }
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <header>
+      <span class="eyebrow">HELLO, NICE TO MEET YOU</span>
+      <h1>鄭云筑 <span class="sparkle">✿</span></h1>
+      <p class="subtitle">歡迎來到我的小小個人頁！</p>
+      <p class="intro">嗨！我是云筑。喜歡用歌聲享受生活，也喜歡跟著音樂舞動，期待每天都能發現有趣的小事。</p>
+    </header>
+
+    <section class="cards" aria-label="個人資訊">
+      <article class="card">
+        <div class="icon" aria-hidden="true">🎧</div>
+        <h2>我的興趣</h2>
+        <ul>
+          <li>唱歌</li>
+          <li>聽歌</li>
+        </ul>
+      </article>
+      <article class="card">
+        <div class="icon" aria-hidden="true">💃</div>
+        <h2>我的專長</h2>
+        <ul>
+          <li>跳舞</li>
+        </ul>
+      </article>
+    </section>
+
+    <section class="note">
+      <span aria-hidden="true">🌷</span>
+      <strong>用音樂記錄生活，讓每一天都閃閃發亮！</strong>
+      <span aria-hidden="true">✨</span>
+    </section>
+
+    <footer>Made with ♡ by 鄭云筑</footer>
+  </main>
+</body>
+</html>
