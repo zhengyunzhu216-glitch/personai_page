@@ -30,6 +30,17 @@
     }
     .wrap { width: min(880px, calc(100% - 36px)); margin: 0 auto; padding: 34px 0 48px; }
     header { text-align: center; padding: 38px 20px 30px; }
+    .avatar {
+      display: block;
+      width: 148px;
+      height: 148px;
+      margin: 0 auto 18px;
+      border-radius: 50%;
+      object-fit: cover;
+      object-position: center;
+      border: 5px solid #fff;
+      box-shadow: 0 6px 22px #b77b8b2b;
+    }
     .eyebrow {
       display: inline-block; padding: 5px 14px; border-radius: 99px;
       color: var(--pink-dark); background: #ffe8ef; font-size: .88rem;
@@ -63,6 +74,7 @@
     @media (max-width: 600px) {
       .wrap { width: min(100% - 26px, 500px); padding-top: 18px; }
       header { padding: 30px 8px 22px; }
+      .avatar { width: 132px; height: 132px; }
       .cards { grid-template-columns: 1fr; }
       .card { padding: 23px; }
     }
@@ -75,6 +87,11 @@
 <body>
   <main class="wrap">
     <header>
+      <img
+        class="avatar"
+        src="https://raw.githubusercontent.com/zhengyunzhu216-glitch/personai_page/main/IMG_6872%20(1).jpeg"
+        alt="鄭云筑的個人頭像"
+      >
       <span class="eyebrow">HELLO, NICE TO MEET YOU</span>
       <h1>鄭云筑 <span class="sparkle">✿</span></h1>
       <p class="subtitle">歡迎來到我的小小個人頁！</p>
